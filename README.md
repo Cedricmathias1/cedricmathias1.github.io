@@ -43,4 +43,4 @@ npx serve .
 
 ---
 
-📍 Cork, Ireland · [Portfolio](https://cedricmathias1.github.io) · [LinkedIn](https://linkedin.com/in/cedric-mathias) · cedricmathias1@gmail.com
+📍 Dublin, Ireland · [Portfolio](https://cedricmathias1.github.io) · [LinkedIn](https://linkedin.com/in/cedric-mathias) · cedricmathias1@gmail.com
