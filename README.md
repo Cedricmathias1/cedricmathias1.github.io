@@ -15,11 +15,13 @@ Single-page home (`index.html`) plus three standalone case-study pages. All stat
 | `drip.html` | Case study: Drip Circular App |
 | `usch.html` | Case study: Unified Student Communication Hub |
 | `images/` | Screenshots used across the case studies |
-| `Cedric-Mathias-CV.pdf` | Downloadable CV |
+| `Cedric Mathias CV .pdf` | Downloadable CV |
 
 ## Stack
 
-HTML5, CSS3 (custom properties, no framework), vanilla JavaScript. Fonts via Google Fonts. Every page ships its own SEO metadata — Open Graph, Twitter Card, and Person JSON-LD.
+HTML5, CSS3 (custom properties, no framework), vanilla JavaScript. System fonts, no external requests. Every page has its own Open Graph and Twitter Card metadata; the home page adds Person JSON-LD.
+
+Two parts of the home page are interactive: `cup-demo.js` (a playable version of the reusable-cup journey) and `visitor-dots.js` (landing-page conversion drawn as 1,000 visitors).
 
 ## Preview
 

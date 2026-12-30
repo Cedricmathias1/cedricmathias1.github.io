@@ -32,15 +32,15 @@ window.portfolioProjects = [
     "note": "A team capstone and working pilot proposal. No production adoption lift is claimed.",
     "screens": [
       [
-        "images/musgrave-home.png",
+        "images/musgrave-home.webp",
         "Home dashboard with loyalty barcode, cup journey and coffee reminders"
       ],
       [
-        "images/musgrave-rewards.png",
+        "images/musgrave-rewards.webp",
         "Rewards catalogue with visible progression and unlocks"
       ],
       [
-        "images/musgrave-eco.png",
+        "images/musgrave-eco.webp",
         "Eco Rewards prototype tracking reusable-cup activity"
       ]
     ]
@@ -78,15 +78,15 @@ window.portfolioProjects = [
     "note": "A service-design concept. The screens do not represent a production AI system or measured environmental savings.",
     "screens": [
       [
-        "images/drip-profile.png",
+        "images/drip-profile.webp",
         "Sustainability profile with progress, Eco Points and store credit"
       ],
       [
-        "images/drip-sell.png",
+        "images/drip-sell.webp",
         "Resale concept with garment condition and earnings information"
       ],
       [
-        "images/drip-repair.png",
+        "images/drip-repair.webp",
         "Repair-service concept and available service options"
       ]
     ]
@@ -124,15 +124,15 @@ window.portfolioProjects = [
     "note": "Prototype evaluation results across 45 students, not live integration or overload-reduction metrics.",
     "screens": [
       [
-        "images/USCH_Dashboard.png",
+        "images/USCH_Dashboard.webp",
         "Unified dashboard with priority actions, events and messages"
       ],
       [
-        "images/Notifications.png",
+        "images/Notifications.webp",
         "Notification prototype with an academic priority hierarchy"
       ],
       [
-        "images/Focus_Mode.png",
+        "images/Focus_Mode.webp",
         "Focus Mode prototype for a quieter study experience"
       ]
     ]

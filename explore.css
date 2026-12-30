@@ -61,11 +61,6 @@
   object-fit: cover;
   object-position: center top;
 }
-#prototype-reward .prototype-image img { object-position: center 8%; }
-.prototype-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
-.prototype-tabs button { border: 0; border-radius: 0; border-bottom: 2px solid transparent; min-height: 44px; padding-inline: 8px; background: transparent; color: var(--night-muted); cursor: pointer; }
-.prototype-tabs button:hover { color: var(--night-accent); }
-.prototype-tabs button[aria-selected=true] { color: var(--night-accent); border-bottom-color: currentColor; }
 .prototype-footer > a { margin-left: auto; }
 .proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding-block: 36px; border-bottom: 1px solid var(--line); }
 .proof strong, .job-metrics strong, .dialog-metrics strong, .metric-art strong, .art-conversion, .launch-ranks { display: block; color: var(--ink); font: 600 clamp(1.5rem, 3.5vw, 2.75rem)/1.15 var(--sans); font-variant-numeric: tabular-nums; }
@@ -165,7 +160,6 @@
 @media (max-width: 430px) {
   .prototype-footer, .prototype-bar { padding-inline: 12px; }
   .prototype-footer { column-gap: 8px; }
-  .prototype-tabs button { padding-inline: 6px; }
   .prototype-footer > a { margin-left: 0; padding-inline: 8px; }
   .card-featured .card-copy { padding: 24px; }
   .proof, .job-metrics { grid-template-columns: 1fr; gap: 12px; }
